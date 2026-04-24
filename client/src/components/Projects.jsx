@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 
 const projects = [
-  { icon:'fa-pills', title:'MediLink', desc:'A full-stack medicine ordering and inventory management system with role-based access control, real-time delivery tracking, and integrated payment verification.', tech:['MongoDB','Express','React','Node.js','JWT'], tags:'mern', live:'https://medilinkpharmacy.vercel.app/', github:null },
-  { icon:'fa-graduation-cap', title:'Online Learning Platform', desc:'An e-learning platform enabling students to browse and enroll in courses. Features JWT-based authentication, instructor dashboards, and a modern responsive UI.', tech:['MongoDB','Express','React','Node.js','JWT'], tags:'mern', live:null, github:null },
+  { icon:'fa-pills', title:'MediLink', desc:'A full-stack medicine ordering and inventory management system with role-based access control, real-time delivery tracking, and integrated payment verification.', tech:['MongoDB','Express','React','Node.js','JWT'], tags:'mern', live:'https://medilinkpharmacy.vercel.app/', github:'https://github.com/HawiGenene1/Medilink' },
+  { icon:'fa-graduation-cap', title:'Online Learning Platform', desc:'An e-learning platform enabling students to browse and enroll in courses. Features JWT-based authentication, instructor dashboards, and a modern responsive UI.', tech:['MongoDB','Express','React','Node.js','JWT'], tags:'mern', live:null, github:'https://github.com/HawiGenene1/Online-Learning' },
   { icon:'fa-video', title:'Video Conferencing App', desc:'Real-time video conferencing application with peer-to-peer communication via WebRTC, live chat via Socket.io, and dynamic participant management.', tech:['TypeScript','Next.js','WebRTC','Socket.io','Node.js'], tags:'webrtc typescript', live:null, github:null },
 ]
 

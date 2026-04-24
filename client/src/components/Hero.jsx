@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 
-const roles = ['Full-Stack Developer','React & Next.js Dev','Node.js Engineer','WebRTC Enthusiast']
+const roles = ['Full-Stack Developer','Web Developer']
 
 export default function Hero() {
   const typedRef = useRef(null)
