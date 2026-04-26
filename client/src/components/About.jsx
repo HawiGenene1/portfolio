@@ -21,7 +21,6 @@ export default function About() {
             <div className="about-image-wrap reveal">
               <div className="about-avatar">
                 <div className="avatar-placeholder"><span>HG</span></div>
-                <div className="avatar-ring"></div>
               </div>
               <div className="about-stats">
                 {[['3+','Projects'],['5+','Technologies'],['1','Internship']].map(([n,l]) => (
@@ -52,9 +51,7 @@ export default function About() {
         .about-grid { display:grid; grid-template-columns:1fr 1.6fr; gap:4rem; align-items:start; }
         .about-image-wrap { display:flex; flex-direction:column; align-items:center; gap:2rem; }
         .about-avatar { position:relative; width:200px; height:200px; }
-        .avatar-placeholder { width:200px; height:200px; border-radius:50%; background:linear-gradient(135deg,var(--accent),var(--accent-2)); display:flex; align-items:center; justify-content:center; font-size:3rem; font-weight:800; color:#fff; position:relative; z-index:1; }
-        .avatar-ring { position:absolute; inset:-8px; border-radius:50%; border:2px dashed var(--accent); opacity:0.5; animation:spin 20s linear infinite; }
-        @keyframes spin { to{transform:rotate(360deg)} }
+        .avatar-placeholder { width:200px; height:200px; border-radius:12px; background:linear-gradient(135deg,var(--accent),var(--accent-2)); display:flex; align-items:center; justify-content:center; font-size:3rem; font-weight:800; color:#fff; position:relative; z-index:1; }
         .about-stats { display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; }
         .stat-card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:1rem 1.25rem; text-align:center; min-width:80px; transition:all var(--transition); }
         .stat-card:hover { border-color:var(--accent); transform:translateY(-3px); box-shadow:0 4px 20px var(--accent-glow); }
