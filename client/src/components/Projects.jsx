@@ -3,10 +3,10 @@ import { useEffect, useRef, useState } from 'react'
 const projects = [
   { icon:'fa-pills', title:'MediLink', desc:'A full-stack medicine ordering and inventory management system with role-based access control, real-time delivery tracking, and integrated payment verification.', tech:['MongoDB','Express','React','Node.js','JWT'], tags:'mern', live:'https://medilinkpharmacy.vercel.app/', github:'https://github.com/HawiGenene1/Medilink' },
   { icon:'fa-graduation-cap', title:'Online Learning Platform', desc:'An e-learning platform enabling students to browse and enroll in courses. Features JWT-based authentication, instructor dashboards, and a modern responsive UI.', tech:['MongoDB','Express','React','Node.js','JWT'], tags:'mern', live:null, github:'https://github.com/HawiGenene1/Online-Learning' },
-  { icon:'fa-video', title:'Video Conferencing App', desc:'Real-time video conferencing application with peer-to-peer communication via WebRTC, live chat via Socket.io, and dynamic participant management.', tech:['TypeScript','Next.js','WebRTC','Socket.io','Node.js'], tags:'webrtc typescript', live:null, github:null },
+  { icon:'fa-video', title:'Video Conferencing App', desc:'Real-time video conferencing application with peer-to-peer communication via WebRTC, live chat via Socket.io, and dynamic participant management.', tech:['TypeScript','Next.js','WebRTC','Socket.io','Node.js'], tags:'webrtc', live:null, github:'https://github.com/MeronTekle07/Video-Conference-Web-App' },
 ]
 
-const filters = ['all','mern','webrtc','typescript']
+const filters = ['all','mern','webrtc']
 
 export default function Projects() {
   const [active, setActive] = useState('all')
@@ -38,7 +38,7 @@ export default function Projects() {
           </div>
           <div className="projects-grid">
             {visible.map(p => (
-              <div className="project-card reveal" key={p.title}>
+              <div className="project-card reveal visible" key={p.title}>
                 <div className="project-top">
                   <div className="project-icon"><i className={`fas ${p.icon}`}></i></div>
                   <div className="project-links">
